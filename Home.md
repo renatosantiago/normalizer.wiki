@@ -1,5 +1,5 @@
 # Normalizing Job Titles process - Java
-The idea of this app is to implements  to find the closest word match.
+The idea of this app is to implements Levenshtein distance to find the closest word match.
 Internally we have a list of positions with the following titles:
 * **Architect**
 * **Software engineer**
