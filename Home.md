@@ -17,5 +17,7 @@ exemple:
 
 
 
-## How to Run
-it's a simple java project, clone the repository and open in your preferred IDE and run the class NormalizerApp
+## Description
+The app struct is built as a simple java project using maven to manage the unit tests dependencies.
+
+The class **NormalizeApp** contains the main method where you can run the app, this class just calls the implementation passing a input string to normalize and return the normalized job title
