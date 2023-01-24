@@ -25,10 +25,12 @@ The class **NormalizerApp** contains the main method where you can run the app, 
 ![Captura de Tela 2023-01-24 às 11 57 44](https://user-images.githubusercontent.com/3075542/214328485-9166a398-e1d1-498f-b490-d84cd50e055d.png)
 
 * **NormalizeService class**
+
   contains a list with normalized titles and is responsible for calling the method to compare the closest match and return the 
   normalization.
 
 * **Utils class**
-  contains the method `_**getLevenshteinDistance**_` that calculates the Levenshtein distance.
+
+  contains the method `getLevenshteinDistance` that calculates the Levenshtein distance.
 
 
