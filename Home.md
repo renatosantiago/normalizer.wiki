@@ -20,4 +20,6 @@ exemple:
 ## Description
 The app struct is built as a simple java project using maven to manage the unit tests dependencies.
 
-The class **NormalizeApp** contains the main method where you can run the app, this class just calls the implementation passing a input string to normalize and return the normalized job title
+The class **NormalizerApp** contains the main method where you can run the app, this class just calls the implementation passing a input string to normalize and return the normalized job title
+
+![Captura de Tela 2023-01-24 às 11 57 44](https://user-images.githubusercontent.com/3075542/214328485-9166a398-e1d1-498f-b490-d84cd50e055d.png)
