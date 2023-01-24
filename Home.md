@@ -23,3 +23,9 @@ The app struct is built as a simple java project using maven to manage the unit 
 The class **NormalizerApp** contains the main method where you can run the app, this class just calls the implementation passing a input string to normalize and return the normalized job title
 
 ![Captura de Tela 2023-01-24 às 11 57 44](https://user-images.githubusercontent.com/3075542/214328485-9166a398-e1d1-498f-b490-d84cd50e055d.png)
+
+* **NormalizeService**
+  contains a list with normalized titles and is responsible for calling the function to compare the closest match and return the 
+  normalization
+
+
